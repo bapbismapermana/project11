@@ -1,0 +1,17 @@
+{
+  "ApplicationVersion": "4.3.2.1",
+  "UserName": "pln",
+  "Date": "2026-04-19 05:52",
+  "FormSettings": {
+    "IsNRGChecked": true,
+    "IsMATChecked": true,
+    "IsDEMChecked": true,
+    "IsUserConstraintChecked": true,
+    "ThreadCount": -1,
+    "IsFillRCompareChecked": true,
+    "IsRunGdx2Veda": true,
+    "None": false,
+    "Times": true,
+    "Osemosys": false
+  }
+}
